@@ -4,4 +4,4 @@
 2. bbb
 
 
-luego npm install
+luego `npm install`
